@@ -1,0 +1,463 @@
+/*↓いつも最初必要*/
+@charset "UTF-8";
+/*html　ブラウザのデフォルト　フォントサイズ*/
+html {
+  font-size: 100%;
+}
+
+/*body*/
+/*fontfamilyフォント種類　lineheight行の高さ　color色*/
+body {
+  font-family: "游ゴシック体", "Yu Gothic", sans-serif;
+  line-height: 1.7;
+  color: red;
+}
+
+/*aタグの傍線の指定*/
+a {
+  text-decoration: none;
+}
+
+/*img画像大きさ指定*/
+img {
+  max-width: 100%;
+}
+
+/*wrapperクラス　max-width横幅最大”1100px”　margin中心”0　auto”　paddingスマホ向け余白0.4％*/
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 4%;
+}
+
+/*背景画像いっぱい表示*/
+.big-bg {
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+/*見出し*/
+/*pagetitle　Make～　*/
+.page-title {
+  font-size: 5rem;
+  font-family: 'Philosopher', serif;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+/*ボタン*/
+/*borderradiusは角が丸い四角*/
+.button {
+  font-size: 1.375rem;
+  background: #0bd;
+  color: #fff;
+  border-radius: 5px;
+  padding: 18px 32px;
+}
+
+/*hoverはカーソルを重ねたときの疑似クラス*/
+.button:hover {
+  background: #0090aa;
+}
+
+
+/*header*/
+.page-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+/*logo画像の大きさ指定*/
+.logo {
+  width: 210px;
+  margin-top: 14px;
+}
+
+/*mein-navタグの指定*/
+/*displayいっぱい　サイズ　texttransform大文字小文字指定　*/
+.main-nav {
+  display: flex;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  margin-top: 34px;
+  list-style: none;
+}
+
+.main-nav li {
+  margin-left: 36px;
+}
+
+.main-nav a {
+  color: #fff;
+}
+
+.main-nav a:hover {
+  color: #432;
+}
+
+
+/*home*/
+/*home　id　image背景画像指定*/
+#home {
+    background-image: url(IMG_0856.jpg),linear-gradient(#c9ffbf, #ffafbd);
+    background-blend-mode: luminosity;
+    min-height: 100vh;
+}
+
+#home　.page-title {
+  text-transform: none;
+}
+
+/*中心本文home-content　text-alignテキスト揃え位置*/
+.home-content {
+  text-align: center;
+  margin-top: 10%;
+}
+
+.home-content p {
+  font-size: 1.125rem;
+  margin: 10px 0 42px;
+}
+
+
+/* モバイル版
+------------------------------- */
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 2.5rem;
+    }
+
+    /* HEADER */
+    .main-nav {
+        font-size: 1rem;
+        margin-top: 10px;
+    }
+    .main-nav li {
+        margin: 0 20px;
+    }
+
+    /* HOME */
+    .home-content {
+        margin-top: 20%;
+    }
+
+    /*MENU*/
+    .menu-content {
+      margin-top: 20%;
+    }
+
+    .bix-box {
+      grid-column: auto;
+      grid-row: auto;
+    }
+
+    .bx-box img {
+      height: 100%
+    }
+
+    /*CONTACT*/
+    #contact page-title {
+      margin-top: 40px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      max-width: 100%;
+    }
+
+
+    #location .wrapper,
+    #sns .wrapper {
+      flex-direction: column;
+    }
+
+    .location-info,
+    .location-map,
+    .sns-box {
+      width: 100%;
+    }
+    .sns-box {
+      margin-bottom: 30px;
+    }
+
+}
+
+
+
+
+
+
+/*NEWS-------------------------------------------------------------------------------------*/
+#news {
+  background-image:  url(images/news-bg.jpg);
+  height: 300px;
+  margin-bottom: 40px;
+}
+
+#news .page-title {
+  text-align: center;
+}
+
+
+/*footer------------------------------------*/
+/*まとめて表示の場合はbackgroundのみでok*/
+footer {
+  background: #432;
+  text-align: center;
+  padding: 26px 0;
+}
+
+footer p {
+  color: #fff;
+  font-size: 0.875rem;
+}
+
+
+/*news-contents　display　flex横並び　  justify-contentどの位置並びか*/
+.news-contents {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+
+/*article記事部分--------------------------------*/
+article {
+  width: 60%;
+  color: #432;
+  order: 2;
+}
+
+.post-info {
+  position: relative;
+  padding-top: 4px;
+  margin-bottom: 40px;
+}
+
+.post-date {
+  background: #0bd;
+  border-radius: 50%;
+  color: #fff;
+  width: 100px;
+  height: 100px;
+  font-size: 1.625rem;
+  text-align: center;
+  position: absolute;
+  top: 0;
+  padding-top: 10px;
+}
+
+/*日付と年の間の線*/
+.post-date span {
+  font-size: 1rem;
+  border-top: 1px rgba(255, 255, 255,.5) solid;
+  padding-top: 6px;
+  display: block;
+  width: 60%;
+  margin: 0 auto;
+}
+
+.post-title {
+  font-family: "Yu Mincho", "YuMincho", serif;
+  font-size: 2rem;
+  font-weight: normal;
+}
+.post-title,
+.post-cat {
+  margin-left: 120px;
+}
+
+article img {
+  margin-bottom: 20px;
+}
+article p {
+  margin-bottom: 1rem;
+}
+
+
+/*asideサイドバー部分--------------------------------*/
+aside {
+  width: 22%;
+  order: 3;
+}
+
+/*border-bottom下線指定　solidは線の種類　1本線　　　　　　　　　　　　　　　　　　　sub-titleの線指定！！*/
+.sub-title {
+  font-size: 1.375rem;
+  padding: 0 8px 8px;
+  border-bottom: 2px #0bd solid;
+  font-weight: normal;
+}
+
+.aside p {
+  padding: 12px 10px;
+}
+
+/*listの点をなくすnone*/
+.sub-menu {
+  margin-bottom: 60px;
+  list-style: none;
+}
+
+.sub-menu li {
+  border-bottom: 1px #ddd solid;
+}
+
+/*displayblockはリストいっぱいクリック範囲*/
+.sub-menu a {
+  color: #432;
+  padding: 10px;
+  display: block;
+}
+
+/*カーソル会わせたときの色*/
+.sub-menu a:hover {
+  color: #0bd;
+}
+
+/*新メニュー登場　表示---------------------------------*/
+.ad {
+  order: 1;
+}
+
+
+
+/*MENU----------------------------------------------------------------------------*/
+#menu {
+  background-image: url(images/menu-bg.jpg);
+  /*コンテンツ量が画面サイズより大きい場合、heightではなくmin-heightで指定*/
+  min-height: 100vh;
+}
+
+.menu-content {
+  max-width: 560vh;
+  margin-top: 10%;
+}
+
+.menu-content .page-title {
+  text-align: center;
+}
+
+.menu-content .p {
+  font-size: 1.125rem;
+  margin: 10px 0 0;
+}
+
+/*wrappergridコンテンツ */
+.grid {
+  /*display: grid; その要素はコンテナ */
+  display: grid;
+  /*gap　余白 */
+  gap: 26px;
+  /*grid-template-columns: 1fr 1fr 1frもしくはrepeat(3, 1fr)で1：1：11列に3つ */
+  /*スマホ用　minmaxで画像小さくならない*/
+  /*auto-fit　1列3つ限定せず画面幅に合わせ折り返す*/
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 6%;
+  margin-bottom: 50px;
+}
+
+/*1枚目のメニュー　4線×4線のマス目の1～3マス利用*/
+.bix-box {
+  grid-column: 1 / 3;
+  grid-row: 1 / 3;
+}
+
+.big-box img {
+  height: 94%;
+  width: 100%;
+}
+
+/*CONTACT--------------------------------------------------------------------*/
+#contact {
+  background-image: url(images/contact-bg.jpg);
+  min-height: 10vh;
+}
+
+
+form div {
+  margin-bottom: 14px;
+}
+
+label {
+  font-size: 1.125rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  background: rgba(255, 255, 255,.5);
+  border: 1px #fff solid;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  max-width: 240px;
+}
+
+textarea {
+  width: 100%;
+  max-width: 480px;
+  height: 6rem;
+}
+
+input[type="submit"] {
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/*地図部分-------------------------------*/
+#location {
+  padding: 4% 0;
+}
+
+/*情報と地図　flex横並び　*/
+#location .wrapper {
+  display: flex;
+  justify-content: space-around;
+}
+
+.location info {
+  width: 22%;
+}
+
+.location info p {
+ padding: 12px 10px;
+}
+
+.location map {
+  width: 74%;
+}
+/* iframe */
+iframe {
+    width: 200%;
+}
+
+
+/*SNSプラグ----------------------------------------------*/
+#sns {
+  background: #FAF7F0;
+  padding: 4% 0;
+}
+
+#sns .wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+#sns .sub-title {
+  margin-bottom: 30px;
+}
+
+.sns-bpx {
+  width: 30%
+}

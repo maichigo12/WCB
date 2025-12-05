@@ -1,0 +1,53 @@
+<!--HTMLいつも最初必要 -->
+<!doctype html>
+<html lang="ja">
+<!--WEBで表示されない　Head -->
+   <head>
+     <!--metaいつも必要 -->
+      <meta charset="UTF-8">
+      <!--title　WEBタブ-->
+      <title>WCB CAFE</title>
+      <meta name="description" content="おいしいコーヒー">
+      <!--iconタブ画像　画像はfavicon.png-->
+      <link rel="icon" type="image/png" href="images/favicon.png">
+      <!--リセットCSS-->
+      <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+      <!--フォント-->
+      <link href="https://fonts.googleapis.com/css?family=Philosopher&display=swap" rel="stylesheet">
+      <!--CSS読み-->
+      <link rel="stylesheet" href="stylecafe.css">
+
+   </head>
+
+<body>
+  <!-- div　idはhome　classはbig-bg-->
+  <div id="home" class="big-bg">
+    <!--header一番上の箇所のこと　classはpage-header wrapper-->
+   <header class="page-header wrapper">
+    <!--h1　a　href=index.htmlへリンク　画像クラスはlogo　画像はlogo.svg　画像名はWCBカフェフォーム-->
+    <h1><a href="index.html"><img class="logo" src="images/logo.svg" alt="WCBカフェフォーム"></a></h1>
+    <!--navナビゲーションメニューのこと-->
+    <nav>
+      <!--ul番号なし箇条書きリスト　classはmain-nav-->
+      <ul class="main-nav">
+        <!--list　a　href=～.htmlへリンク　表示名はNEWS-->
+        <li><a href="news.html">NEWS</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+   </header>
+
+　 <!--div　classはhomecontentrapper -->
+   <div class="home-content wrapper">
+     <!-- h2　classはpage　title　title名　Make your　day-->
+     <h2 class="page-title">We'll Make Your Day</h2>
+     <!--p段落 -->
+     <p>おしゃれなカフェで癒やされてみませんか？無添加の食材で体の中からリフレッシュ</p>
+     <!--a　classはbutton　a=リンク　href=リンク先menu.html　表示文はメニューを見る-->
+     <a class="button" href="menu.html">メニューを見る</a>
+   </div>
+ </div>
+
+</body>
+</html>

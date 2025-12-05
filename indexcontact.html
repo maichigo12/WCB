@@ -1,0 +1,129 @@
+<!--HTMLいつも最初必要 -->
+<!doctype html>
+<html lang="ja">
+<!--WEBで表示されない　Head -->
+   <head>
+     <!--metaいつも必要 -->
+      <meta charset="UTF-8">
+
+      <!--スマホ　サイトの横幅に合わせてすべてそのまま表示-->
+      <meta name="viewpoint" content="width=device-width, initial-scale=1">
+
+
+
+      <!--title　WEBタブ-->
+      <title>WCB CAFE - CONTACT</title>
+      <meta name="description" content="おいしいコーヒー">
+      <!--iconタブ画像　画像はfavicon.png-->
+      <link rel="icon" type="image/png" href="images/favicon.png">
+      <!--リセットCSS-->
+      <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+      <!--フォント-->
+      <link href="https://fonts.googleapis.com/css?family=Philosopher&display=swap" rel="stylesheet">
+      <!--CSS読み-->
+      <link rel="stylesheet" href="stylecafe.css">
+
+   </head>
+
+<body>
+  <!-- div　idはnews　classはbig-bg-->
+  <div id="contact" class="big-bg">
+     <!--header一番上の箇所のこと　classはpage-header wrapper-->
+  　 <header class="page-header wrapper">
+      <!--h1　a　href=index.htmlへリンク　画像クラスはlogo　画像はlogo.svg　画像名はWCBカフェフォーム-->
+      <h1><a href="index.html"><img class="logo" src="images/logo.svg" alt="WCBカフェフォーム"></a></h1>
+       <!--navナビゲーションメニューのこと-->
+       <nav>
+         <!--ul番号なし箇条書きリスト　classはmain-nav-->
+         <ul class="main-nav">
+           <!--list　a　href=～.htmlへリンク　表示名はNEWS-->
+           <li><a href="news.html">NEWS</a></li>
+           <li><a href="menu.html">MENU</a></li>
+           <li><a href="contact.html">CONTACT</a></li>
+         </ul>
+       </nav>
+     </header>
+
+
+     <div class="wrapper">
+       <h2 class="page-title">CONTACT</h2>
+       <!--form　action　でフォーム作成タグ------------------------------------------------->
+       <form action="#">
+         <div>
+           <!--lavel　for　nameとid　name関連付け、　input　type　textテキスト入力フォーム-->
+           <label for="name">名前</label>
+           <input type="text" id="name" name="your-name">
+         </div>
+
+         <div>
+           <label for="email">メールアドレス</label>
+           <input type="email" id="email" name="your-email">
+         </div>
+
+         <div>
+           <label for="message">メッセージ</label>
+           <!--messageはtxtarea-->
+           <textarea id="message" name="your-message"></textarea>
+         </div>
+
+         <input type="submit" class="btton" value="送信">
+
+       </form>
+     </div>
+
+ </div>
+
+<!--section　ひとかたまり　--------------------------------->
+<section id="location">
+  <div class="wrapper">
+    <div class="location-info">
+      <h3 class="sub-title">カフェ東駅前店</h3>
+      <p>
+      address:三重県桑名市有楽町1-2-3<br>
+      tel:09012345678<br>
+      open time:08:00am-19:00pm<br>
+      close day:Wednesday<br>
+      </p>
+    </div>
+
+    <div class="location-map">
+    <iframe src="https://www.google.co.jp/maps/d/embed?mid=173Sm3vFSF_9F9gl-JEwLAbixvzoyDSYi" width="640" height="480"></iframe>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!--SNS　section-------------------------------------------->
+<section id="sns">
+  <div class="wrapper">
+    <div class="sns-box">
+      <h3 class="sub-title">Facebook</h3>
+      <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs=timeline&width=340&height=315&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="340" height="315" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+    </div>
+
+    <div class="sns-box">
+      <h3 class="sub-title">Twitter</h3>
+      <a class="twitter-timeline" data-height="315" href="https://twitter.com/a?ref_src=twsrc%5Etfw">Tweets by a</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    </div>
+
+    <div class="sns-box">
+      <h3 class="sub-title">Youtube</h3>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/8EJ3zbKTWQ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+ <!--footer作成　smallタグは免責や著作権注釈　&copyはCマーク------------>
+ <footer>
+   <div class="wrapper">
+     <p><small>&copy; 2020 Mai</small></p>
+   </div>
+ </footer>
+</body><!------------------------------------------------------------>
+</html>
